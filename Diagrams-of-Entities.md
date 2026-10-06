@@ -88,10 +88,9 @@ erDiagram
     
     users {
         Long id PK
-        String username
+        String email
         String first_name
         String last_name
-        String email
         String avatar_url
         String password
         SubscriptionPlan plan
