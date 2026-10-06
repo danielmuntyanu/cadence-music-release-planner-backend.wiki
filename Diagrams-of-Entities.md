@@ -94,6 +94,8 @@ erDiagram
         String avatar_url
         String password
         SubscriptionPlan plan
+        UserRole role
+        Instant createdAt
         boolean blacklisted
     }
 
