@@ -44,11 +44,11 @@ flowchart LR
     users -- "1" --- rel4
     rel4 -- "N" --- artists
 
-    artists -- "1" --- rel5
+    artists -- "M" --- rel5
     rel5 -- "N" --- releases
 
     artists -- "1" --- rel6
-    rel6 -- "1" --- socials
+    rel6 -- "N" --- socials
 
     releases -- "1" --- rel7
     rel7 -- "N" --- songs
